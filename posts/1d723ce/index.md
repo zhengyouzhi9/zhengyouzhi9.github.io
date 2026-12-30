@@ -33,11 +33,11 @@ ___
 
 ## A星算法的实现
 
-作者采用 **`C&#43;&#43;`** 来实现 `A*` 算法，代码已上传至[此仓库](https://github.com/YouZhiZheng/AStar)
+作者采用 **`C&#43;&#43;`** 来实现 `A*` 算法，代码已上传至[此仓库](https://github.com/zhengyouzhi9/AStar)
 
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
-> URL: https://YouZhiZheng.github.io/posts/1d723ce/  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
+> URL: https://zyzhi.top/posts/1d723ce/  
 

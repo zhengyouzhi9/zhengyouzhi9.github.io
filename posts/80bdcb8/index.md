@@ -172,6 +172,6 @@ AUC值越高，表示模型越具有区分正负样本的能力。在实际应�
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
 > URL: http://localhost:1313/posts/80bdcb8/  
 

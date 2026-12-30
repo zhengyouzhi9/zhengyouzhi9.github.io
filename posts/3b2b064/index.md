@@ -2,7 +2,7 @@
 
 ## 前言
 
-由于笔者具备一定的C语言基础，所以在本文中对于C语言的语法不再会进行赘述，主要专注与C&#43;&#43;语法。为了更好的学习C&#43;&#43;，笔者找了一些题目来进行练习，所有题目与题解均可在[此仓库](https://github.com/YouZhiZheng/AUT1400-2)找到。
+由于笔者具备一定的C语言基础，所以在本文中对于C语言的语法不再会进行赘述，主要专注与C&#43;&#43;语法。为了更好的学习C&#43;&#43;，笔者找了一些题目来进行练习，所有题目与题解均可在[此仓库](https://github.com/zhengyouzhi9/AUT1400-2)找到。
 
 本学习笔记适用于 **「具备一定C语言基础，想要使用C&#43;&#43;来编写代码」**  的读者。
 
@@ -4808,6 +4808,6 @@ ___
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
-> URL: https://YouZhiZheng.github.io/posts/3b2b064/  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
+> URL: https://zyzhi.top/posts/3b2b064/  
 

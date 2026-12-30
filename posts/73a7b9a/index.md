@@ -50,6 +50,6 @@ tmux中有三个核心概念：`Session, Window, Pane`, 可以查下面的示意
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
-> URL: https://YouZhiZheng.github.io/posts/73a7b9a/  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
+> URL: https://zyzhi.top/posts/73a7b9a/  
 

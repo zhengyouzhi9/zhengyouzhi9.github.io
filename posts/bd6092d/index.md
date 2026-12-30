@@ -43,6 +43,6 @@ public:
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
-> URL: https://YouZhiZheng.github.io/posts/bd6092d/  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
+> URL: https://zyzhi.top/posts/bd6092d/  
 

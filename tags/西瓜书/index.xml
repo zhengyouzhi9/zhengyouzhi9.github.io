@@ -1,8 +1,8 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>西瓜书 - 标签 - zyz的技术博客</title>
+    <title>西瓜书 - 标签 - Youzhi Zheng</title>
     <link>http://localhost:1313/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/</link>
-    <description>西瓜书 - 标签 | zyz的技术博客</description>
+    <description>西瓜书 - 标签 | Youzhi Zheng</description>
     <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>youzhizheng9@gmail.com (zyz)</managingEditor>
       <webMaster>youzhizheng9@gmail.com (zyz)</webMaster><lastBuildDate>Mon, 25 Nov 2024 11:14:23 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/" rel="self" type="application/rss+xml" /><item>
   <title>西瓜书学习笔记</title>

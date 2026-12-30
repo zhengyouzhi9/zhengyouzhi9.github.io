@@ -152,6 +152,6 @@
 
 ---
 
-> 作者: [zyz](https://github.com/YouZhiZheng)  
-> URL: https://YouZhiZheng.github.io/posts/c0ef113/  
+> 作者: [zyz](https://github.com/zhengyouzhi9)  
+> URL: https://zyzhi.top/posts/c0ef113/  
 
